@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CampusTrack Web Portal</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #edf2f7; margin: 0; padding: 40px; }
+        .hero { max-width: 800px; margin: 0 auto; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #1a365d; }
+        p { color: #4a5568; line-height: 1.6; }
+        .btn { display: inline-block; background: #2b6cb0; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; font-weight: bold; margin-top: 20px; }
+        .btn:hover { background: #2c5282; }
+        .card { background: #f7fafc; border-left: 4px solid #3182ce; padding: 15px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>CampusTrack — Lost Item & Anti-Theft System</h1>
+        <p><strong>Vellore Institute of Technology (VIT) Course Project</strong></p>
+        <p>Welcome to the web interface component. This portal connects directly with the unified CampusTrack database layer and demonstrates <strong>Java Servlet Integration</strong> (<code>HttpServlet</code>, <code>doGet</code>, <code>doPost</code>).</p>
+        <div class="card">
+            <h4>Available Endpoints:</h4>
+            <ul>
+                <li><a href="items"><code>/items</code></a> — View Lost & Found inventory and submit new item reports</li>
+                <li><a href="items?type=LOST"><code>/items?type=LOST</code></a> — Filter for reported lost items</li>
+                <li><a href="items?type=FOUND"><code>/items?type=FOUND</code></a> — Filter for recovered found items</li>
+                <li><a href="items?format=json"><code>/items?format=json</code></a> — Real-time JSON API data feed</li>
+            </ul>
+        </div>
+        <a class="btn" href="items">Launch Web Portal &rarr;</a>
+    </div>
+</body>
+</html>
